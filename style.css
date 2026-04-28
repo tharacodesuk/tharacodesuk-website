@@ -1,0 +1,100 @@
+/* PAGE STYLE */
+body {
+  padding: 40px;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(to right, #eef2f3, #dfe9f3);
+}
+
+/* TITLE */
+h1 {
+  text-align: center;
+  font-size: 48px;
+  color: #1f3c88;
+  margin-bottom: 40px;
+}
+
+/* GENERAL SECTIONS */
+section {
+  margin-bottom: 50px;
+}
+
+/* TOP SECTION */
+.top-section {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+/* TEXT */
+p {
+  font-size: 20px;
+  line-height: 1.8;
+  color: #444;
+}
+
+/* MAIN IMAGE */
+.left-img {
+  width: 280px;
+  height: 380px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* SMALL IMAGES CENTER */
+.small-images {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  margin: 40px 0;
+}
+
+.small-images img {
+  width: 130px;
+  height: 130px;
+  object-fit: cover;
+  border-radius: 10px;
+  transition: 0.3s;
+}
+
+.small-images img:hover {
+  transform: scale(1.1);
+}
+
+/* SINGLE TEXT */
+.single-text {
+  text-align: center;
+  max-width: 800px;
+  margin: auto;
+}
+
+/* SPLIT LAYOUT */
+.split {
+  display: flex;
+  gap: 30px;
+  align-items: center;
+}
+
+/* REVERSE (IMAGE LEFT) */
+.reverse {
+  flex-direction: row-reverse;
+}
+
+/* SPLIT IMAGES */
+.split img {
+  width: 260px;
+  height: 260px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+/* LIST */
+.list-section {
+  text-align: center;
+}
+
+ul {
+  display: inline-block;
+  text-align: left;
+  font-size: 20px;
+  line-height: 2;
+}
